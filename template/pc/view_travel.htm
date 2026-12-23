@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>{$eyou.field.seo_title}</title>
+    <meta name="description" content="{$eyou.field.seo_description}" />
+    <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+    <link href="{eyou:global name='web_ico' /}" rel="shortcut icon" type="image/x-icon" />
+    {eyou:static file="skin/style/pintuer.css" /}
+    {eyou:static file="skin/style/header.css" /}
+    {eyou:static file="skin/style/style.css" /}
+    {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+    <!--[if lt IE 9]>{eyou:static file="skin/js/respond.js" /} <![endif]-->
+    <style>
+        #pc-header{background-color: #383838;}
+        #pc-header .navbar{background-color: #383838;}
+        .energyPowerDetail .post .title {
+            position: absolute;
+            top: 300px;
+            color: #fff;
+        }
+
+        .energyPowerDetail .post .title1 {
+            left: 54%;
+        }
+
+        .energyPowerDetail .post .title2 {
+            left: 120px;
+            top: 320px;
+        }
+
+        .energyPowerDetail .post .title3 {
+            left: 44%;
+            top: 260px;
+        }
+
+        .energyPowerDetail .post .title p {
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        .energyPowerDetail .post .title .subtitle {
+            font-size: 22px;
+            font-weight: 600;
+            line-height: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <!--网站公用头部——开始-->
+    {eyou:include file="header.htm" /}
+    <div class="layout">
+        <div class="container">
+            <div class="line">
+                <div class="x12">
+                    <div class="nav-bread">
+                        <i class="fa fa-home margin-small-right" aria-hidden="true"></i>{eyou:position/}
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="line">
+                <div class="x12">
+                    <div class="sidebar-l">
+                        <!--内容 begin-->
+                        <div class="article energyPowerDetail">
+                            <div class="padding-large bg-white">
+                                <div class="post">
+
+                                    {eyou:diyfield type='imgs' id='imageList' name='$eyou.field.imageList'}
+                                    <img src='{$imageList.image_url}' />
+                                    {/eyou:diyfield}
+                                    <div class="blank"></div>
+
+                                </div>
+
+
+                                <div class="padding-large-top border-top height">
+                                    <div class="line">
+                                        <div class="x10">
+
+                                        </div>
+                                        <div class="x2 text-center">
+                                            <a href="/index.php?m=home&c=Lists&a=index&tid=73"
+                                                class="button button-big button-block bg-yellow margin-top radius-rounded border-none text-default"><i
+                                                    class="fa fa-mail-reply margin-small-right"></i>返回列表</a>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blank"></div>
+                </div>
+
+            </div><!--line end-->
+        </div>
+        <div class="blank-big"></div>
+    </div>
+    <!--网站公用底部——开始-->
+    {eyou:include file="footer.htm" /}
+    <!--网站公用底部——结束-->
+    {eyou:static file="skin/js/pintuer.js" /}
+    {eyou:static file="skin/js/common.js" /}
+</body>
+
+</html>

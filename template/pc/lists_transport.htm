@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head> 
+    <title>{$eyou.field.seo_title}</title> 
+    <meta name="renderer" content="webkit" /> 
+    <meta charset="utf-8" /> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=0,minimal-ui" /> 
+    <meta name="description" content="{$eyou.field.seo_description}" /> 
+    <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+    <link href="{eyou:global name='web_cmspath' /}/favicon.ico" rel="shortcut icon" type="image/x-icon" /> 
+    <link rel="stylesheet" type="text/css" href="https://www.eyoucms.com/skin/css/model-style.css" />
+    {eyou:static file="skin/style/pintuer.css" /}
+    {eyou:static file="skin/style/header.css" /}
+    {eyou:static file="skin/style/style.css" /}
+    {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+</head>
+<body>
+{eyou:include file="header.htm" /}
+<!-- 第一 -->
+<div class="layout bg-gray" id="boxBanner">
+    <h2 id="titleContent">在册大件运输车辆</h2>
+    <h2 id="headline" style="top:210px;">200+<span>辆</span></h2>
+    <h2 id="headline" style="top:270px;">主营业务</h2>
+    <h2 id="headline1" style="top:320px;width: 320px;">普通货物运输、大型货物运输、运输货物装卸货车租赁服务、普通货物仓储、运输咨询服务</h2>
+	<div class="line">
+		<div class="x12">
+			<div class="slides owl-carousel dot-center slides-arrow">
+			{eyou:adv pid='10'}
+				<div class="item">
+					<img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+				</div>
+			{/eyou:adv}
+			</div>
+		</div>
+	</div>
+	<div class="modelBox"></div>
+</div>
+<!-- 第二 -->
+<div class="layout bg-gray" id="boxBanner">
+    <div class="posiBox">
+        <h2 id="secondContent">专业能力助风电</h2>
+        <h2 id="secondHeadline" style="width: 320px;">公司随着经济的发展和市场的需要，不断整合资源使得公司为风电行业多次出色、圆满地完成运输任务，成为风电大件运输行业骨干力量</h2>
+    </div>
+	<div class="line">
+		<div class="x12">
+			<div class="slides owl-carousel dot-center slides-arrow">
+			{eyou:adv pid='11'}
+				<div class="item">
+					<img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+				</div>
+			{/eyou:adv}
+			</div>
+		</div>
+	</div>
+	<div class="modelBox"></div>
+</div>
+<!-- 第三 -->
+<div class="thirdBox">
+    <div class="thirdContent">
+        <h1>多种车型样样全</h1>
+        <p class="p1">专业从事风电大件运输业务，拥有庞大的运输车队及遍布全国的业务操作网点，同时有强大的整体保险支持，全面保障客户的利益。</p>
+        <p class="p2">公司拥有在册大件运输车辆达200+辆，车型涉及叶片长途运输车辆、发电机车辆、机舱叶轮车辆、360倒运车辆等。</p>
+    </div>
+    <img src="{eyou:global name='web_templets_pc'/}/skin/images/right2_02.png" alt="">
+</div>
+<!-- 第四 -->
+<div class="fourBox">
+    <p class="fourTitle">不断进步永创新</p>
+    <div class="fourContent">
+        <div class="fourContents">
+            <p class="p_1" style="margin-bottom: 20px;"><span>·质量管理体系认证</span><br/>本公司通过了ISO9001: 2008质量管理体系认证，具备交通部颁发的四类大件运输资质。</p>
+            <p class="p_3"><span>·GPS定位系统</span><br/>公司车辆均安装有车载GPS管理系统。利用GPS定位线路规划功能固定线路行驶，一旦有异常情况发生，系统将自动报警并形成记录减少事故发生。利用GPS的跟踪定位功能，在运输途中，货主、车主、管理人员等都可以通过网络定位随时随地了解车辆的具体方位和安全状况。</p>
+        </div>
+        <img src="{eyou:global name='web_templets_pc'/}/skin/images/zl.png" alt="">
+    </div>
+</div>
+<!--网站公用底部——开始-->
+{eyou:include file="footer.htm" /}
+<!--网站公用底部——结束-->
+</body>
+<style>
+#pc-header{
+	position: fixed;
+	z-index: 100;
+	width: 100%;
+}
+.bannerSwper{width: 100%;object-fit:cover;}
+#titleContent{position: absolute;z-index: 99;top:156px;color: #000;font-weight: 700;font-size:28px;left: 116px;
+	translate: none;
+    rotate: none;
+    scale: none;
+}
+#headline{position: absolute;z-index: 99;color: #000;font-weight: 700;font-size: 24px;left: 116px;
+	translate: none;
+    rotate: none;
+    scale: none;
+}
+#headline1{position: absolute;z-index: 99;color: #000;font-size: 16px;left: 116px;
+	translate: none;
+    rotate: none;
+    scale: none;
+}
+.posiBox{position: absolute;z-index: 99;color: #fff;right:140px;top:180px;}
+
+#secondContent{color: #fff;font-weight: 700;font-size: 24px;left: 900px;margin-bottom: 20px;}
+#secondHeadline{color: #fff;left: 900px;font-size: 14px;font-weight: normal;}
+#headline span{font-size: 14px;font-weight: normal;}
+#boxBanner{position: relative;}
+.thirdBox{width: 100%;display: flex;}
+.thirdBox .thirdContent{width: 30%;height: 500px;background-color: rgb(0, 86, 120);color: #fff;position: relative;}
+.thirdContent h1{font-size:22px;position: absolute;font-weight: bold;color: #fff;top: 100px;left: 64px;}
+.thirdContent .p1{font-size:14px;position: absolute;color: #fff;top: 150px;left: 64px;width: 250px;}
+.thirdContent .p2{font-size:14px;position: absolute;color: #fff;top: 260px;left: 64px;width: 250px;}
+.thirdBox img{width: 70%;height: 500px;}
+.fourTitle{width: 100%;text-align: center;font-size: 22px;font-weight: bold;color: #000;margin: 30px auto;}
+.fourBox{width: 100%;}
+.fourContent{display: flex;width: 86%;margin:0 auto 20px;}
+.fourContents{width: 60%;height: 400px;padding:0 30px;box-sizing: border-box;padding-top: 36px;}
+.fourContents p{font-size: 16px;}
+.fourContents p span{font-weight: bold;}
+.fourContents .p_2{margin: 30px 0;}
+
+.fourContent  img{height: 400px;margin-left: 160px;}
+</style>
+</html>
+<script>
+var windowHeight = $(window).height()+'px';
+$('.bannerSwper').css({'height':windowHeight})
+$(window).scroll(function(event){
+    var toTop = $(window).scrollTop();
+    if(toTop>100){
+    $('#pc-header').hide()
+    }else{
+    $('#pc-header').show()
+    }
+});
+</script>

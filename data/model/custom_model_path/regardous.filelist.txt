@@ -1,0 +1,5 @@
+application/common/model/Regardous.php
+application/home/controller/Regardous.php
+application/home/model/Regardous.php
+template/pc/lists_regardous.htm
+template/pc/view_regardous.htm

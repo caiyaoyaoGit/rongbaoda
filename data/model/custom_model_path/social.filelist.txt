@@ -1,0 +1,5 @@
+application/common/model/Social.php
+application/home/controller/Social.php
+application/home/model/Social.php
+template/pc/lists_social.htm
+template/pc/view_social.htm

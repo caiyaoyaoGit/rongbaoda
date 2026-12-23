@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title>{$eyou.field.seo_title}</title> 
+        <meta name="renderer" content="webkit" /> 
+        <meta charset="utf-8" /> 
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=0,minimal-ui" /> 
+        <meta name="description" content="{$eyou.field.seo_description}" /> 
+        <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+        <link href="{eyou:global name='web_cmspath' /}/favicon.ico" rel="shortcut icon" type="image/x-icon" /> 
+        <link rel="stylesheet" type="text/css" href="https://www.eyoucms.com/skin/css/model-style.css" />
+        {eyou:static file="skin/style/pintuer.css" /}
+        {eyou:static file="skin/style/header.css" /}
+        {eyou:static file="skin/style/style.css" /}
+        {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+    </head>
+    <body>
+        {eyou:include file="header.htm" /}
+        <div class="layout bg-gray" id="boxBanner">
+            <div class="titlePos">
+                <h2 id="titleContent" class="fristContent">广阳湖风电厂</h2>
+                <!-- <h2 id="headline" style="top:220px;"></h2> -->
+                <h2 id="headline" class="secondContent">总装机容量-100MW</h2>
+                <h2 id="headline" class="thirdContent" style="width: 350px;">安装单机容量为2.2MW的风力发电机组46台，型号V120/2200KW柔性钢塔风力发电机组，轮毂中心高度为152米、叶轮直径120m。
+            </div>
+            </h2>
+            <div class="line">
+                <div class="x12">
+                    <div class="slides owl-carousel dot-center slides-arrow zhoushan1" style="display: none;">
+                    {eyou:adv pid='12'}
+                        <div class="item">
+                            <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                        </div>
+                    {/eyou:adv}
+                    </div>
+                    <div class="slides owl-carousel dot-center slides-arrow longqiu" style="display: none;">
+                        {eyou:adv pid='14'}
+                            <div class="item">
+                                <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                            </div>
+                        {/eyou:adv}
+                    </div>
+                    <div class="slides owl-carousel dot-center slides-arrow tangzhuang" style="display: none;">
+                        {eyou:adv pid='17'}
+                            <div class="item">
+                                <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                            </div>
+                        {/eyou:adv}
+                    </div>
+                </div>
+            </div>
+            <div class="modelBox"></div>
+        </div>
+        <div class="layout bg-gray" id="boxBanner">
+            <h2 id="titleContent2" class="fourthContent">让我们使用"绿色能源"</h2>
+            <h2 id="headline2" class="fifthContent" style="top:17%;width: 480px;">融保达广洋湖100MW风电场位于江苏省扬州市宝应县广洋湖镇，隶属扬州市，总面积约43.8平方公里。项目静态投资9.3亿元，工程动态投资9.45亿。年发电量约26000万kWh，年产值约1.4亿元，每年税收约1700万元。
+            </h2>
+            <div class="line">
+                <div class="x12">
+                    <div class="slides owl-carousel dot-center slides-arrow zhoushan" style="display: none;">
+                    {eyou:adv pid='13'}
+                        <div class="item">
+                            <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                        </div>
+                    {/eyou:adv}
+                    </div>
+                    <div class="slides owl-carousel dot-center slides-arrow longqiu" style="display: none;">
+                        {eyou:adv pid='15'}
+                            <div class="item">
+                                <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                            </div>
+                        {/eyou:adv}
+                    </div>
+                    <div class="slides owl-carousel dot-center slides-arrow xi_an" style="display: none;">
+                        {eyou:adv pid='16'}
+                            <div class="item">
+                                <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                            </div>
+                        {/eyou:adv}
+                    </div>
+                    <div class="slides owl-carousel dot-center slides-arrow tangzhuang" style="display: none;">
+                        {eyou:adv pid='18'}
+                            <div class="item">
+                                <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                            </div>
+                        {/eyou:adv}
+                    </div>
+                </div>
+            </div>
+            <div class="modelBox"></div>
+        </div>
+        <div class="bottomBox">
+            <h2 class="project" >项目并网时间</h2>
+            <p class="projectTime">项目于2019年11月首批36台风机并网，2020年1月2日46台风机全部已建成并网发电。</p>
+        </div>
+        <!--网站公用底部——开始-->
+        {eyou:include file="footer.htm"/}
+        <!--网站公用底部——结束-->
+        <!-- <div class="wrapper">
+            <header>
+                <div class="description">
+                    <h1>{eyou:global name='web_name' /}</h1>
+                    <h2></h2>
+                    <nav>
+                        <div class="bitcron_nav_container">
+                            <div class="bitcron_nav">
+                                <div class="mixed_site_nav_wrap site_nav_wrap">
+                                    <ul class="mixed_site_nav site_nav sm sm-base">
+                                         <li><a href="/" class="active current">首页</a></li>
+                                         {eyou:channel type='top' currentstyle='selected'}
+                                         <li><a href="{$field.typeurl}" class="{$field.currentstyle}">{$field.typename}</a></li>
+                                         {/eyou:channel}
+                                    </ul>
+                                    <div class="clear clear_nav_inline_end"></div>
+                                </div>
+                            </div>
+                            <div class="clear clear_nav_end">
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </header>
+            <main>
+                <article class="content">
+                    <h1>{$eyou.field.title}</h1>
+                    <div class="meta">
+                        <span class="item"><time>{$eyou.field.add_time|MyDate='Y-m-d H:i:s',###}</time></span>
+                        <span class="item">{eyou:arcclick /} °C</span>
+                        <span>{$eyou.field.author}</span>
+                    </div>
+                    <div class="post">
+             
+                    </div>
+                </article>
+                <section class="pager">
+                    <p>
+                        上一篇：
+                        {eyou:prenext get='pre'}
+                        <a href="{$field.arcurl}" title="{$field.title}">{$field.title|html_msubstr=###,0,20}</a>  
+                        {eyou:else /}
+                        没有了
+                        {/eyou:prenext}
+                    </p>
+                    <p>
+                        下一篇：
+                        {eyou:prenext get='next'}
+                        <a href="{$field.arcurl}" title="{$field.title}">{$field.title|html_msubstr=###,0,20}</a>  
+                        {eyou:else /}
+                        没有了
+                        {/eyou:prenext}
+                    </p>
+                </section>
+            </main>
+        </div>
+        <footer><span>{eyou:global name='web_copyright' /}</span></footer> -->
+
+    </body>
+    <style>
+        #boxBanner{position: relative;}
+        #pc-header{
+            position: fixed;
+            z-index: 100;
+            width: 100%;
+        }
+        .bannerSwper{width: 100%;object-fit:cover;}
+        #titleContent{color: #fff;font-weight: 700;font-size: 24px;
+            translate: none;
+            rotate: none;
+            scale: none;
+            margin-bottom: 20px;
+        }
+        #headline{color: #fff;font-weight: 500;font-size: 17px;
+            translate: none;
+            rotate: none;
+            scale: none;
+        }
+        .titlePos{position: absolute;top:35%;right:160px;width:350px;z-index: 15;}
+        #titleContent2{position: absolute;z-index: 99;top:10%;color: #000;font-weight: 700;font-size: 24px;left:176px;
+            translate: none;
+            rotate: none;
+            scale: none;
+        }
+        #headline2{position: absolute;z-index: 99;color: #000;font-weight: 500;font-size: 17px;left: 176px;
+            translate: none;
+            rotate: none;
+            scale: none;
+        }
+        .bottomBox{width: 94%;margin: 10px auto;}
+        .bottomBox .project{font-size: 22px;font-weight: 700;}
+        .bottomBox p{font-size: 16px;margin-top: 10px;}
+    </style>
+
+</html>
+<script>
+var windowHeight = $(window).height()+'px';
+$('.bannerSwper').css({'height':windowHeight})
+$(window).scroll(function(event){
+    var toTop = $(window).scrollTop();
+    if(toTop>100){
+        $('#pc-header').hide()
+    }else{
+        $('#pc-header').show()
+    }    
+});
+function getParameterByName(name) {
+    var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
+    results = regex.exec(window.location.href);
+    if (!results) return null;
+    if (!results[2]) return '';
+    return decodeURIComponent(results[2].replace(/\+/g, " "));
+}
+//判断文字显示内容
+var myParam = getParameterByName('page');
+if(myParam==1){
+    $('.fristContent').text('周山风电厂');
+    $('.secondContent').text('总装机容量-50MW');
+    $('.thirdContent').text('风电场位于江苏省高邮市周山镇，高邮市位于江苏省中西部，隶属扬州市，属于长江三角洲沿江经济带，东邻兴化。');
+    $('.fourthContent').text('让我们使用"绿色能源');
+    $('.fifthContent').text('高邮市属亚热带温润气候区，常年主导风为东南风，平均风速5.4米/秒；本风电场场址东西长约8.4km，南北宽约5.0km，总面积约37.1 km² 。');
+    $('.projectTime').text('项目于2019年10月17日首批并网发电，2019年12月20日全部风机投产发电。 ');
+    $('.zhoushan').show();
+    $('.zhoushan1').show()
+    // $('.longqiu').hide()
+}else if(myParam==2){
+    $('.fristContent').text('龙虬风电厂');
+    $('.secondContent').text('总装机容量-50MW');
+    $('.thirdContent').text('风电场位于江苏省高邮市龙虬镇，项目装容量49.5MW。');
+    $('.fourthContent').text('让我们使用"绿色能源');
+    $('.fifthContent').text('安装17台风力发电机组，其中11台V3.3MW机组，6台V2.2MW风电机组。');
+    $('.projectTime').text('项目2020年3月开工建设，2020年12月全部并网发电');
+    // $('.zhoushan').hide()
+    // $('.zhoushan1').hide()
+    $('.longqiu').show()
+}else if(myParam==3){
+    $('.fristContent').text('西安丰风电厂');
+    $('.secondContent').text('总装机容量-50MW');
+    $('.thirdContent').text('融保达西安丰50MW风电场位于江苏省宝应县西安丰镇，项目装容量52.8MW，安装24台V2.2MW风力发电机组。');
+    $('.fourthContent').text('让我们使用"绿色能源');
+    $('.fifthContent').text('融保达西安丰50MW风电场位于江苏省宝应县西安丰镇，项目装容量52.8MW，安装24台V2.2MW风力发电机组。');
+    $('.projectTime').text('项目2019年11月开工建设，2020年12月已全部并网发电。');
+    $('.zhoushan1').show()
+    // $('.zhoushan').hide()
+    // $('.longqiu').hide()
+    $('.xi_an').show()
+}else if(myParam==4){
+    $('.fristContent').text('汤庄风电厂');
+    $('.secondContent').text('总装机容量-49.5MW');
+    $('.thirdContent').text('融保达汤庄50.6MW风电场位于江苏省高邮市汤庄镇，项目装容量49.5MW，安装20台风力发电机组，其中15台V2.2MW机组，5台V3.3MW风电机组。');
+    $('.fourthContent').text('让我们使用"绿色能源');
+    $('.fifthContent').text('融保达汤庄50.6MW风电场位于江苏省高邮市汤庄镇，项目装容量49.5MW，安装20台风力发电机组，其中15台V2.2MW机组，5台V3.3MW风电机组。');
+    $('.projectTime').text('项目2020年3月开工建设，2020年12月全部并网发电。');
+    $('.tangzhuang').show()
+}else if(myParam==5){
+    $('.fristContent').text('汤庄风电厂');
+    $('.secondContent').text('总装机容量-49.5MW');
+    $('.thirdContent').text('融保达汤庄50.6MW风电场位于江苏省高邮市汤庄镇，项目装容量49.5MW，安装20台风力发电机组，其中15台V2.2MW机组，5台V3.3MW风电机组。');
+    $('.fourthContent').text('让我们使用"绿色能源');
+    $('.fifthContent').text('融保达汤庄50.6MW风电场位于江苏省高邮市汤庄镇，项目装容量49.5MW，安装20台风力发电机组，其中15台V2.2MW机组，5台V3.3MW风电机组。');
+    $('.projectTime').text('项目2020年3月开工建设，2020年12月全部并网发电。');
+    $('.zhoushan1').show()
+    // $('.zhoushan').hide()
+    // $('.longqiu').hide()
+    $('.xi_an').show()
+}
+</script>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>{eyou:global name='web_title' /}_{eyou:global name='web_name' /}</title>
+<meta name="description" content="{eyou:global name='web_description' /}" />
+<meta name="keywords" content="{eyou:global name='web_keywords' /}" />
+<link href="{eyou:global name='web_ico' /}" rel="shortcut icon" type="image/x-icon" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+{eyou:static file="skin/style/pintuer.css" /}
+{eyou:static file="skin/style/header.css" /}
+{eyou:static file="skin/style/style.css" /}
+{eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+<!--[if lt IE 9]>{eyou:static file="skin/js/respond.js" /}<![endif]-->
+</head>
+<body>
+{eyou:include file="header.htm" /}
+<!-- 轮播广告 -->
+<div class="layout bg-gray" id="boxBanner">
+    <h2 id="titleContent">风电&光伏</h2>
+    <h2 id="headline" style="top:40%;" class="animate__backInLeft">328.5 MW 装机量</h2>
+    <h2 id="headline" style="top:48%;" class="animate__backInLeft">726 GW·h 发电量</h2>
+    <h2 id="headline" style="top:56%;" class="animate__backInLeft">723,096 T 减碳</h2>
+	<div class="line">
+		<div class="x12">
+			{eyou:adv pid='19'}
+				<div class="item">
+					<img  src="{$field.litpic}" class="img-responsive bannerSwper">
+				</div>
+			{/eyou:adv}
+		</div>
+	</div>
+	<div class="modelBox"></div>
+</div>
+<!-- 风电业务&项目分布 -->
+<div class="chartBox" style="margin-bottom: 0;">
+    <div class="chartMap">
+        <span class="leftTitle">风电业务&项目分布</span>
+        <div class="chartRightBox">
+            <!-- <span class="activeSpan">已有项目</span>
+            <span>待建项目</span> -->
+        </div>
+    </div>
+    <!-- 高邮地图 -->
+    <div class="chartMapContent">
+        <div id="chart_map"> <img src="{eyou:global name='web_templets_pc' /}/skin/images/fd.png" alt=""></div>
+    </div>
+</div>
+<!-- 光伏业务&项目分布 -->
+<div class="chartBox" style="padding-bottom: 20px;">
+    <div class="chartMap">
+        <span class="leftTitle">光伏业务&项目分布</span>
+        <div class="chartRightBox">
+            <!-- <span class="activeSpan">已有项目</span>
+            <span>待建项目</span> -->
+        </div>
+    </div>
+    <!-- 高邮地图 -->
+    <div class="chartMapContent">
+        <div id="chart_map2"> <img src="{eyou:global name='web_templets_pc' /}/skin/images/gf.png" alt=""></div>
+    </div>
+</div>
+<!-- 零碳产业园 -->
+<div class="industrialPark">
+    <h1>零碳产业园</h1>
+    <h2>未来1年，融保达将携手合作伙伴在新疆-北屯建设首个零碳产业园</h2>
+    <p class="introduce">该产业园基于"新型电力系统" "零碳数字系统"和"绿色新工业集群"三大创新支柱打造，到2025年助力当地实现50亿元绿色新工业产值，创造3,000个绿色高科技岗位，实现30亿吨二氧化碳年减排的目标</p>
+    <div class="parkBox">
+        <div class="parkContent">
+            <div><img src="{eyou:global name='web_templets_pc' /}/skin/images/system1.png" alt=""></div>
+            <div class="parkRight">
+                <h2>新型电力系统</h2>
+                <p>通过智能物联网源荷互动控制系统和基于绿氢的零碳能源岛，园区80%能源由本地的风电、光伏直供，20%与电网交易，实现100%绿色零碳能源供给。入园企业电价低于工商业标准电价</p>
+            </div>
+            
+        </div>
+        <div class="parkContent">
+            <div><img src="{eyou:global name='web_templets_pc' /}/skin/images/system.png" alt=""></div>
+            <div class="parkRight">
+                <h2>零碳数字系统</h2>
+                <p>打造零碳数字习题，赋予园区内产品可追踪溯源、符合各类国际标准、经过权威机构认证的“零碳绿码”，无惧碳关税壁垒，通行全球</p>
+            </div>
+        </div>
+        <div class="parkContent">
+            <div><img src="{eyou:global name='web_templets_pc' /}/skin/images/system2.png" alt=""></div>
+            <div class="parkRight">
+                <h2>绿色新工业集群</h2>
+                <p>零碳产业园布局新能源电池、新能源汽车、新能源装备三大绿色产业集群，打造千亿级零碳新工业体系。</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="bgBox"><img class="bgJpg" src="{eyou:global name='web_templets_pc' /}/skin/images/bg.jpg" alt=""></div>
+<!--网站公用底部——开始-->
+{eyou:include file="footer.htm" /}
+<!--网站公用底部——结束-->
+
+
+</body>
+<style>
+    #m-header{z-index: 100;}
+    .BMap_stdMpPan,.BMap_stdMpZoom .BMap_button,.BMap_stdMpSliderBgTop, .BMap_stdMpSliderBar,.BMap_stdMpSliderBgBot,.anchorBL{
+      width: 0 !important;
+      height: 0 !important;
+      bottom: -100px;
+      display: none;
+    }
+    .anchorB{
+      display: none !important;
+    }
+    #pc-header{
+        position: fixed;
+        z-index: 100;
+        width: 100%;
+    }
+    .bannerSwper{width: 100%;object-fit: cover;object-position: 50% 50%;}
+    #titleContent{position: absolute;z-index: 99;top:27%;color: #fff;font-weight: 700;font-size: 32px;left:16%;
+        translate: none;
+        rotate: none;
+        scale: none;
+    }
+    #headline{position: absolute;z-index: 99;color: #fff;font-weight: 500;font-size: 24px;left:16%;
+        translate: none;
+        rotate: none;
+        scale: none;
+        transform: translate3d(0px, 0px, 0px);
+        animation-duration: 2s;
+    }
+    #boxBanner{position: relative;width: 100%;overflow: hidden;}
+    .chartBox{width: 100%;margin: 0px auto;background:rgba(0, 0, 0);}
+    .chartMap{display: flex;justify-content: space-between;padding:14px 20px}
+    .chartMap .leftTitle{font-size: 16px;font-weight: bold;color: #fff;}
+    .chartMapContent{width: 100%;}
+    #chart_map{width: 100%;}
+    #chart_map img{width: 100%;}
+    #chart_map2{width: 100%;height:auto}
+    #chart_map2 img{width: 100%;height: auto}
+    .chartRightBox{color: #fff;font-size: 17px;display: flex;}
+    .chartRightBox span{margin-left: 10px;cursor: pointer;display: block;}
+    /* .chartRightBox span:hover{font-weight: 700;} */
+    .activeSpan{color: #0267db;border-bottom: 2px solid #0267db;font-weight: 700;}
+    
+    .industrialPark{width: 100%;padding: 20px;box-sizing:border-box;}
+    .industrialPark h1{font-weight:700;font-size: 20px;}
+    .industrialPark h2{font-size: 14px;padding-top: 10px;font-weight: 700;}
+    .industrialPark .introduce{font-size: 14px;width: 94%;margin: 20px auto;}
+    .parkBox{width: 100%;margin: 0 auto;}
+    .parkBox .parkContent{width: 100%;display: flex;justify-content: space-between; }
+    .parkBox .parkContent img{width: 80px;height: auto;display: block;margin: 10px auto;flex-shrink: 0;}
+    .parkBox .parkContent p{margin-top: 14px;}
+    .parkRight{width: 70%;}
+    .bgBox{width: 100%;text-align: center;margin-bottom: 20px;}
+    .bgJpg{width: 90%;}
+    .mapStyle{color: antiquewhite;}
+    /* .BMap_noprint{background-image: url('https://www.xirongchuneng.com/uploads/allimg/upload/20240112170158.png')!important;} */
+    </style>
+<!-- <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.3&ak=0ymDXajCcXvWTrWUn6nVsKU69IMf8isH"></script> -->
+<script>
+var windowHeight = $(window).height()+'px';
+$('.bannerSwper').css({'height':windowHeight})
+//切换
+$('.chartRightBox span').click(function(){
+    console.log($(this).index())
+    $(this).addClass("activeSpan").siblings().removeClass("activeSpan");
+})
+// //地图
+// var controlOptions = {
+//     enableMapLogo: false, // 设置不显示地图LOGO
+//     enableZoomControl: false, // 设置显示放大缩小按钮
+// };
+// // var map = new BMap.Map("chart_map");
+// // var map2 = new BMap.Map("chart_map2");
+// mapBus("chart_map");
+// mapBus("chart_map2");
+// function mapBus(boxName,id){
+//     // 创建地图控件配置项
+//     let map = new BMap.Map(boxName);
+//     var cityName = '高邮市';
+//     map.enableScrollWheelZoom();
+//     var bdary = new BMap.Boundary();
+//     bdary.get(cityName, function (rs) {       //获取行政区域       
+//         map.clearOverlays();        //清除地图覆盖物  
+//         //for循环都删除掉了，只剩下这个
+//         //网上查了下，东西经南北纬的范围
+//         var EN_JW = "180, 90;";         //东北角
+//         var NW_JW = "-180,  90;";       //西北角
+//         var WS_JW = "-180, -90;";       //西南角
+//         var SE_JW = "180, -90;";        //东南角
+//         //4.添加环形遮罩层
+//         var ply1 = new BMap.Polygon(rs.boundaries[0] + SE_JW + SE_JW + WS_JW + NW_JW + EN_JW + SE_JW, { strokeColor: "none", fillColor: "rgb(246,246,246)", fillOpacity:0.8, strokeOpacity: 1 }); //建立多边形覆盖物
+//         map.addOverlay(ply1);  
+//         //5. 给目标行政区划添加边框，其实就是给目标行政区划添加一个没有填充物的遮罩层
+//         var ply = new BMap.Polygon(rs.boundaries[0], { strokeWeight: 0, strokeColor: "",fillColor: "",strokeOpacity: 1});
+//         map.addOverlay(ply); 
+//         map.setViewport(ply.getPath());    //调整视野
+//         map.centerAndZoom(new BMap.Point(119.488038, 32.857053), 10); // (经度, 纬度)，12为初始缩放级别
+//         map.disableScrollWheelZoom(); // 禁止鼠标滚轮缩放
+//         //禁止拖拽
+//         map.disableDragging();
+//         //禁用双击放大
+//         map.disableDoubleClickZoom();
+//         //禁用双指操作缩放
+//         map.disablePinchToZoom();
+//         //禁用键盘操作
+//         map.disableKeyboard();
+//         //在地图添加点
+//         var arrPoint= [];
+//         var widthPx = '';
+//         var textAlign = 'right';
+//         if(boxName=='chart_map'){
+//             widthPx = '120px'
+//             arrPoint=[
+//             {lat:119.5164,lon:32.951902,url:'周山风电厂（50MW）'},
+//             {lat:119.520749,lon:32.833331,url:'龙虬风电厂（50MW）'},
+//             {lat:119.731,lon:32.777371,url:'汤庄风电厂（50MW）'},
+//             {lat:119.470584,lon:32.773782,url:'西安丰风电厂（50MW）'}];
+//         }else{
+//             widthPx = '230px'
+//             arrPoint=[{lat:119.377975,lon:33.265059,url:'鼎钰玻璃屋顶（4000KW）'},
+//             {lat:119.752533,lon:32.77429,url:'乡镇供电所屋顶（1000KW）'},
+//             {lat:119.477061,lon:32.833331,url:'巨融物联网中心分屋顶（257KW）'}
+//            ];
+//         }
+//         var point,marker,lable,markerIcon,icon,iconImg;
+//         var iconImg = 'https://www.rongbaoda.com/uploads/allimg/upload/20240112170158.png';
+//         var iconImg2 = 'https://www.rongbaoda.com/uploads/allimg/upload/gf.png';
+//         for(let i in arrPoint){
+//             point = new BMap.Point(arrPoint[i].lat, arrPoint[i].lon);
+//             if(boxName=='chart_map'){
+//                 icon = new BMap.Icon(iconImg, new BMap.Size(50, 50));
+//             }else{
+//                 icon = new BMap.Icon(iconImg2, new BMap.Size(50, 50));
+//             }
+//             marker = new BMap.Marker(point,{icon:icon});
+
+//             if(boxName=='chart_map'){
+//                 if(arrPoint[i].url=='汤庄风电厂（50MW）'){
+//                     lable = new BMap.Label(arrPoint[i].url, { offset: new BMap.Size(20, 7)}); 
+//                     textAlign = 'right'
+//                 }else{
+//                     lable = new BMap.Label(arrPoint[i].url, { offset: new BMap.Size(-120, 7)}); // 设置标注的文字信息和位置偏移量
+//                     textAlign = 'left';
+//                 }  
+//             }else{
+//                 textAlign = 'left';
+//                 lable = new BMap.Label(arrPoint[i].url, { offset: new BMap.Size(-218, 7)}); // 设置标注的文字信息和位置偏移量
+//             }
+//             lable.setStyle({
+//                 color:'#000',
+//                 fontSize:'10px',
+//                 fontFamily:'微软雅黑',
+//                 textAlign:textAlign,
+//                 border:'none',
+//                 borderBottom:'1px solid #3c5b8c',
+//                 lineHeight:'20px',
+//                 background:'none',
+//                 width:widthPx
+//             })
+//             map.addOverlay(lable);
+//             map.addOverlay(marker);
+//             marker.setLabel(lable);
+//             // //划过添加样式
+//             // marker.addEventListener("mouseover", function(event){
+//             //     lable = this.getLabel()
+//             //     lable.setStyle({  //给label设置样式，任意的CSS都是可以的
+//             //         fontSize:"15px"
+//             //     });
+//             // });
+//             // marker.addEventListener("mouseout", function(event){
+//             //     lable = this.getLabel()
+//             //     lable.setStyle({  //给label设置样式，任意的CSS都是可以的
+//             //         fontSize:"14px"
+//             //     });
+//             // });
+//             // lable.addEventListener("mouseover", function(event){
+//             //     this.setStyle({  //给label设置样式，任意的CSS都是可以的
+//             //         fontSize:"15px"
+//             //     });
+//             // });
+//             // lable.addEventListener("mouseout", function(event){
+//             //     this.setStyle({  //给label设置样式，任意的CSS都是可以的
+//             //         fontSize:"14px"
+//             //     });
+//             // });
+//             //点击跳转
+//             marker.addEventListener('click', function(event) {
+       
+//                 let urlFlag = event.currentTarget.Sv.lng;
+//                 console.log(urlFlag)
+//                 mapLink(urlFlag)
+                
+//             });
+//             lable.addEventListener('click', function(event) {
+//                 console.log(event)
+//                 let urlFlag = event.currentTarget.point.lng;
+//                 console.log(urlFlag)
+//                 mapLink(urlFlag)
+//             });
+//             // map.addOverlay(marker_temp__);
+//             lable.setPosition(point)// 将标注添加到地图上
+//         }
+
+//        console.log(marker)
+//     });
+// }
+// function mapLink(urlFlag){
+//     if(urlFlag=='119.5164'){
+//         //周山风电厂
+//         window.location.href = '/index.php?m=home&c=View&a=index&aid=124&page=1'
+//         }else if(urlFlag=='119.520749'){
+//             //龙虬风电厂
+//             window.location.href = '/index.php?m=home&c=View&a=index&aid=124&page=2'
+//         }else if(urlFlag=='119.470584'){
+//             //西安丰风电厂
+//             window.location.href = '/index.php?m=home&c=View&a=index&aid=124&page=3'
+//         }else if(urlFlag=='119.731'){
+//             //汤庄风电厂
+//             window.location.href = '/index.php?m=home&c=View&a=index&aid=124&page=4'
+//         }else if(urlFlag=='119.752533'){
+//             //乡镇供电所屋顶
+//             // window.location.href = '/index.php?m=home&c=View&a=index&aid=108&page=5'
+//         }else if(urlFlag=='119.477061'){
+//             //巨融屋顶
+//             // window.location.href = '/index.php?m=home&c=View&a=index&aid=108&page=6'
+//         }
+//     }
+$(window).scroll(function(event){
+    var toTop = $(window).scrollTop();
+    if(toTop>100){
+    $('#pc-header').hide()
+    }else{
+    $('#pc-header').show()
+    }
+});
+</script>
+</html>
+
+{eyou:static file="skin/js/jquery.min.js" /}
+{eyou:static file="skin/js/pintuer.js" /}
+{eyou:static file="skin/js/common.js" /}
+{eyou:static file="skin/js/mobile.js" /}
+<!-- Owl Carousel -->
+{eyou:static file="skin/Lib/OwlCarousel2.21/owl.carousel.min.css" /}
+{eyou:static file="skin/Lib/OwlCarousel2.21/owl.carousel.min.js" /}
+{eyou:static file="skin/Lib/OwlCarousel2.21/custom.js" /}

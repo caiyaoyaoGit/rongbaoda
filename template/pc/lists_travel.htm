@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>{$eyou.field.seo_title}</title>
+    <meta name="renderer" content="webkit" />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=0,minimal-ui" />
+    <meta name="description" content="{$eyou.field.seo_description}" />
+    <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+    <link href="{eyou:global name='web_cmspath' /}/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" type="text/css" href="https://www.eyoucms.com/skin/css/model-style.css" />
+    {eyou:static file="skin/style/pintuer.css" /}
+    {eyou:static file="skin/style/header.css" /}
+    {eyou:static file="skin/style/style.css" /}
+    {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+    <style>
+        .boxBanner {
+            position: relative;
+        }
+
+        #pc-header {
+            position: fixed;
+            z-index: 100;
+            width: 100%;
+        }
+
+        .bannerSwper {
+            width: 100%;
+            /* height: 700px; */
+            object-fit:cover;
+        }
+
+        .travel .titleContent {
+            color: #fff;
+            font-weight: 700;
+            font-size: 20px;
+            translate: none;
+            rotate: none;
+            scale: none;
+            /* margin-bottom: 10px; */
+            margin-bottom: 4%;
+            list-style: disc;
+        }
+
+        #headline {
+            color: #fff;
+            font-weight: 500;
+            font-size: 17px;
+            translate: none;
+            rotate: none;
+            scale: none;
+        }
+
+        .titlePos {
+            position: absolute;
+            top: 30%;
+            right: 16%;
+            /* top: 226px; */
+            /* right: 160px; */
+            width: 350px;
+            z-index: 15;
+        }
+
+        .titlePos2 {
+            position: absolute;
+            top: 50px;
+            left: 80px;
+            z-index: 15;
+        }
+
+        .titlePos2 .title {
+            font-size: 22px;
+            color: #fff;
+            list-style: none;
+            font-weight: 700;
+            text-indent: -1em;
+            margin-bottom: 6%;
+            /* margin-bottom: 20px; */
+        }
+
+        .titlePos2 .titleContent {
+            font-size: 18px;
+            color: #fff;
+        }
+
+        #titleContent2 {
+            position: absolute;
+            z-index: 99;
+            top: 58px;
+            color: #000;
+            font-weight: 700;
+            font-size: 24px;
+            left: 176px;
+            translate: none;
+            rotate: none;
+            scale: none;
+        }
+
+        #headline2 {
+            position: absolute;
+            z-index: 99;
+            color: #000;
+            font-weight: 500;
+            font-size: 17px;
+            left: 176px;
+            translate: none;
+            rotate: none;
+            scale: none;
+        }
+
+        .bottomBox {
+            width: 94%;
+            margin: 10px auto;
+        }
+
+        .bottomBox .project {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .bottomBox p {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .socialResponsibility {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .socialResponsibility .socialBox {
+            width: 32.6%;
+            /* height: 600px; */
+            border-radius: 10px;
+            position: relative;
+            /* cursor: pointer; */
+            overflow: hidden;
+            /* background-color: #000; */
+        }
+
+        .socialResponsibility .socialBox img {
+            width: 100%;
+            /* height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            opacity: 0.9; */
+        }
+
+        /* .socialResponsibility .socialBox img:hover {
+            opacity: 0.5;
+            background-color: #000;
+        } */
+
+        .socialResponsibility .socialBox button {
+            width: 160px;
+            height: 40px;
+            border: 1px solid #000;
+            border-radius: 6px;
+            background-color: #fff;
+            color: #000;
+            font-size: 14px;
+            position: absolute;
+            bottom: 14%;
+            left: 50%;
+            margin-left: -80px;
+            text-align: center;
+            font-weight: 400;
+        }
+
+        .rongyue {
+            padding-right: 30px;
+            padding-top: 20px;
+        }
+        .hemu{
+            padding-top: 50px;
+            padding-left: 30px;
+            padding-right: 0;
+        }
+
+        .rongyue img {
+            height: 120px;
+            margin: 20px 0;
+        }
+
+        .rongyue p {
+            color: #000;
+            font-size: 18px;
+            line-height: 1.4;
+            margin-top: 26px;
+        }
+    </style>
+</head>
+
+<body>
+    {eyou:include file="header.htm" /}
+    <div class="layout bg-white travel boxBanner">
+        <ul class="titlePos">
+            <li class="titleContent">全域旅游顶层设计</li>
+            <li class="titleContent">精品旅游项目设计投资规划</li>
+            <li class="titleContent">生态环保项目开发宣传</li>
+        </ul>
+        <div class="line">
+            <div class="x12">
+                <div class="slides owl-carousel dot-center slides-arrow zhoushan1">
+                    <div class="item">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/travel12.jpeg"
+                            class="img-responsive bannerSwper">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="blank-big"></div>
+    <div class="layout bg-white travel boxBanner">
+        <div class="container">
+            <div class="x12">
+                <div class="title-c text-center">
+                    <h3 style="font-size: 20px;">西融·禾木民宿</h3>
+                </div>
+            </div>
+            <img src="{eyou:global name='web_templets_pc' /}/skin/images/travel62.png" alt="" class="x8">
+
+            <div class="x4 rongyue hemu">
+                <div class="blank-big"></div>
+                <p class="text-sub">西融·禾木是一家清洁能源占比100%的环保民宿</p>
+                <p class="text-sub">建成之初即荣获 “新疆精品民宿”称号</p>
+                <p class="text-sub">在全国首批民宿评定中，获得新疆维吾尔自治区唯一“甲级民宿”称号</p>
+            </div>
+        </div>
+        <!-- <ul class="titlePos2">
+            <li class="title">西融·禾木民宿</li>
+            <li class="titleContent">西融·禾木是一家清洁能源占比100%的环保民宿</li>
+            <li class="titleContent">建成之初即荣获 “新疆精品民宿”称号</li>
+            <li class="titleContent">在全国首批民宿评定中，获得新疆维吾尔自治区唯一“甲级民宿”称号</li>
+        </ul>
+        <div class="line">
+            <div class="x12">
+                <div class="slides owl-carousel dot-center slides-arrow zhoushan1">
+                    <div class="item">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/travel22.jpeg"
+                            class="img-responsive bannerSwper">
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </div>
+    <!-- 融悦酒店 -->
+    <div class="blank-big"></div>
+    <div class="layout bg-white">
+        <div class="container">
+            <div class="x12">
+                <div class="title-c text-center">
+                    <h3 style="font-size: 20px;">融悦酒店</h3>
+                </div>
+            </div>
+            <div class="x4 rongyue">
+                <img src="{eyou:global name='web_templets_pc' /}/skin/images/travel3.png" alt="">
+                <p class="text-sub">融悦酒店位于江苏省宝应县广洋湖镇</p>
+                <p class="text-sub">贯彻“温润一方”理念</p>
+                <p class="text-sub">融合江苏地区传统文化与现代环保理念的精品酒店</p>
+            </div>
+            <img src="{eyou:global name='web_templets_pc' /}/skin/images/travel42.png" alt="" class="x8">
+        </div>
+    </div>
+    <div class="blank-big"></div>
+    <!-- 旅游攻略 -->
+    <div class="layout bg-white">
+        <div class="container">
+            <div class="x12">
+                <div class="title-c text-center">
+                    <h3 style="font-size: 20px;">西融精途</h3>
+                </div>
+            </div>
+            <div class="socialResponsibility">
+                <div class="socialBox">
+                    <!-- <a href="index.php?m=home&c=View&a=index&aid=120"> -->
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/xinjiang.jpg" alt="">
+                        <!-- <button>查看详情</button> -->
+                    <!-- </a> -->
+                </div>
+                <div class="socialBox">
+                    <!-- <a href="index.php?m=home&c=View&a=index&aid=121"> -->
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/nanbei.jpg" alt="">
+                        <!-- <button>查看详情</button> -->
+                    <!-- </a> -->
+                </div>
+                <div class="socialBox">
+                    <!-- <a href="index.php?m=home&c=View&a=index&aid=122"> -->
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/yili.jpg" alt="">
+                        <!-- <button>查看详情</button> -->
+                    <!-- </a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="blank-big"></div>
+    <!--网站公用底部——开始-->
+    {eyou:include file="footer.htm"/}
+    <!--网站公用底部——结束-->
+
+</body>
+<script>
+    var windowHeight = $(window).height()+'px';
+    $('.bannerSwper').css({'height':windowHeight})
+</script>
+
+</html>

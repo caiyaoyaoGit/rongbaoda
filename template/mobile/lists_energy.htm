@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title>{$eyou.field.seo_title}</title> 
+        <meta name="renderer" content="webkit" /> 
+        <meta charset="utf-8" /> 
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=0,minimal-ui" /> 
+        <meta name="description" content="{$eyou.field.seo_description}" /> 
+        <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+        <link href="{eyou:global name='web_cmspath' /}/favicon.ico" rel="shortcut icon" type="image/x-icon" /> 
+        {eyou:static file="skin/style/pintuer.css" /}
+        {eyou:static file="skin/style/header.css" /}
+        {eyou:static file="skin/style/style.css" /}
+        {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+        <!-- <link rel="stylesheet" type="text/css" href="https://www.eyoucms.com/skin/css/model-style.css" /> -->
+   
+    <style>
+        .container-layout{
+            padding-top: 10px!important;
+        }
+        #pc-header{
+            background-color: #383838!important;
+        }
+        #m-header{
+            z-index: 101!important;
+        }
+
+        .banner{width: 100%;padding: 28px 20px 0;box-sizing: border-box;text-align: center;}
+        .bannerBox{width: 100%;display: flex;justify-content: space-between;flex-wrap: wrap;margin-top: 40px;}
+        .bannerTitle{color: #333;font-size: 20px;margin: 0 auto 40px auto;position: relative;font-weight: 600;}
+        .bannerTitle::before{background: #FFD100;
+            content: '';
+            display: block;
+            position: absolute;
+            width: 30px;
+            bottom: -15px;
+            left: 50%;
+            margin-left: -15px;
+            height: 3px;
+        }
+        .bannerTitleContent{text-indent: 2em;text-align: left;color:#000;font-size: 14px;margin-top: 10px;margin-bottom: 0;line-height:1.6;}
+        .energyAdvantageList .energyAdvantage{
+            margin-top: 10px;
+        }
+        .energyAdvantage{
+            width: 100%;
+            display: flex;
+            justify-content:flex-end;
+            align-items: center;
+
+        }
+        .energyAdvantage img{
+            height: 50px;
+            margin-right: 30px;
+        }
+        .energyAdvantage>div{
+            text-align: left;
+            width: 60%;
+        }
+        .energyAdvantage>div p{
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .energyAdvantage>div h3{
+            /* margin-bottom: 0.3em; */
+            font-weight: 600;
+
+        }
+        .socialResponsibility {
+            width: 100%;
+            /* margin-bottom: 30px; */
+        }
+
+        .socialResponsibility .socialBox {
+            width: 100%;
+            height: 230px;
+            border-radius: 10px;
+            position: relative;
+            cursor: pointer;
+            overflow: hidden;
+            background-color: #000;
+            
+            margin-bottom: 20px;
+        }
+
+        .socialResponsibility .socialBox a>img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* position: absolute;
+            top: 0; */
+            opacity: 0.7;
+            background-color: #ccc;
+        }
+
+        .socialResponsibility .socialBox a>img:hover {
+            opacity: 0.5;
+            background-color: #000;
+        }
+
+        .socialResponsibility .socialBoxText {
+            color: #fff;
+            position: absolute;
+            bottom: 10%;
+            right: 0;
+            left: 0;
+            padding: 0 20px;
+            font-size: 16px;
+            box-sizing: border-box;
+            text-align: left;
+        }
+        .socialResponsibility1{
+            padding-bottom: 20px;
+        }
+        .socialResponsibility1 .socialBoxText{
+            position: static!important;
+            padding-top: 10px;
+        }
+
+        .socialResponsibility .socialBoxText .progress {
+            width: 100%;
+            height: 4px;
+            border-radius: 2px;
+            background-color: #7f7f7f;
+            margin: 10px 0;
+        }
+
+        .socialResponsibility .socialBoxText .progress .progressPercent {
+            width: 60%;
+            height: 4px;
+            border-radius: 2px;
+            background-color: #4AFFFF;
+        }
+
+        .socialResponsibility .socialBoxText .learnMore {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .socialResponsibility .socialBoxText .learnMore img {
+            height: 16px;
+            vertical-align: middle;
+        }
+
+        .socialResponsibility .socialBoxText h2 {
+            font-weight: 600;
+            font-size: 22px;
+            color: #fff;
+        }
+
+        .socialResponsibility .energyProductImg {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+       
+
+        .socialResponsibility .energyProduct {
+            width: 100%;
+            /* height: 100%; */
+            /* bottom: -20px;
+            left: 70px; */
+            background-color: #0E5478;
+            padding-bottom: 10px;
+        }
+
+        .socialResponsibility .energyProduct2 {
+            right: 70px;
+            left: auto;
+        }
+
+        .socialResponsibility .energyProduct .energyProductTitle {
+            font-size: 18px;
+            margin-top: 30px;
+        }
+
+        .socialResponsibility .energyProduct .energyProductName {
+            margin: 40px 0 20px;
+        }
+        .socialResponsibility .energyProduct .energyProductDesc{
+            /* min-height: 150px; */
+            font-size: 14px;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        .socialResponsibility .energyProduct .energyAdvantage {
+            margin: 20px 0 30px;
+        }
+        .socialResponsibility1 .energyAdvantage>div{
+            text-align: center;
+        }
+        .socialResponsibility1 .energyAdvantage>div img{
+            margin-right: 0;
+        }
+        .energyInnovate{
+            height: 260px;
+            text-align: left;
+        }
+       
+
+        .energyInnovate h4 {
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.6;
+            margin:0;
+            /* margin-bottom: 50px; */
+        }
+
+        .energyInnovate>img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .energyInnovate p {
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 40px;
+            margin-left: 0px;
+        }
+
+        .energyInnovate p span {
+            font-size: 14px;
+            font-weight: 500;
+            margin-left: 10px;
+        }
+        .energyInnovate .title-c h3:before{
+            left: 3%;
+        }
+
+    </style>
+     </head>
+    <body>
+        {eyou:include file="header.htm" /}
+        <div class="wrapper" style="padding-top: 70px;">
+            <div class="banner">
+                <h3 class="bannerTitle">液流电池  工作原理</h3>
+                <p class="bannerTitleContent">液流电池的概念最早是由美国国家航空航天局（NASA）的L.H. Thaller于1974年提出的。该电池通过正、负极电解液溶液中的活性物质发生可逆氧化还原反应（即价态的可逆变化）实现电能和化学能的相互转化。充电时，正极发生氧化反应使活性物质价态升高，负极发生还原反应使活性物质价态降低；放电过程与之相反。</p>
+                <img src="{eyou:global name='web_templets_pc' /}/skin/images/theory.png" 
+                style="width: 86%;margin-top:20px;">
+            </div>
+            <div class="banner">
+                <h3 class="bannerTitle">钒/铁-铬 液流电池</h3>
+                <p class="bannerTitleContent" style="text-indent: 0;text-align: center;">钒/铁-铬 液流电池技术的研发历史已⻓达40余年。</p>
+                <p class="bannerTitleContent" style="margin-top:6px;text-align: center;text-indent: 0;">采⽤近中性水系电解液配⽅，不燃不爆、安全⽆毒，具备本征安全、⻓寿命等特点。</p>
+                <div class="blank"></div>
+                <div class="energyAdvantageList">
+                    <div class="energyAdvantage">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon1.png"
+                            class="img-thumbnail">
+                        <div>
+                            <h3 class="height-big">本征安全</h3>
+                            <p class="text-default">不燃烧，不爆炸</p>
+                        </div>
+                    </div>
+                    <div class="energyAdvantage">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon2.png"
+                            class="img-thumbnail">
+                            <div>
+                        <h3 class="height-big">长时储能</h3>
+                        <p class="text-default">与功率解耦<br />可实现＞8小时储能时长容量</p>
+                    </div>
+                    </div>
+                    <div class="energyAdvantage">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon3.png"
+                            class="img-thumbnail">
+                            <div>
+                        <h3 class="height-big">超长寿命</h3>
+                        <p class="text-default">＞25年<br />超20，000次充放电循环</p>
+                    </div>
+                    </div>
+                    <div class="energyAdvantage">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon4.png"
+                            class="img-thumbnail">
+                            <div>
+                        <h3 class="height-big">环境友好</h3>
+                        <p class="text-default">无毒无害无危无废<br />电解液可回收再利用</p>
+                    </div>
+                    </div>
+                    <div class="energyAdvantage">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon5.png"
+                            class="img-thumbnail">
+                            <div>
+                        <h3 class="height-big">原材料充足且平价</h3>
+                        <p class="text-default">显著成本优势与降本空间</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner">
+                <h3 class="bannerTitle" style="font-size: 20px;">产品&服务—全钒液流电池</h3>
+                
+                <div class="socialResponsibility">
+                    <div class="socialBox">
+                        <a href="index.php?m=home&c=View&a=index&aid=127">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/fanImg2.png" alt="">
+                            <div class="socialBoxText">
+                                <h2>100kW—超级电堆</h2>
+                                <div class="progress">
+                                    <div class="progressPercent"></div>
+                                </div>
+                                <p>国内功率最大单个电堆<br />首个功率达到100kW的钒电池电堆</p>
+                                <div class="learnMore">
+                                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                        style="height: 20px;">
+                                    <span>进一步了解</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="socialBox">
+                        <a href="index.php?m=home&c=View&a=index&aid=128">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/fanImg3.png" alt="">
+                            <div class="socialBoxText">
+                                <h2>Vstorage-100kW</h2>
+                                <div class="progress">
+                                    <div class="progressPercent"></div>
+                                </div>
+                                <p>分布式小型储能<br />就近为用户提供特殊电力供应</p>
+                                <div class="learnMore">
+                                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                        style="height: 20px;">
+                                    <span>进一步了解</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="socialBox">
+                        <a href="index.php?m=home&c=View&a=index&aid=129">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/fanImg1.png" alt="">
+                            <div class="socialBoxText">
+                                <h2>Vstorage-MW</h2>
+                                <div class="progress">
+                                    <div class="progressPercent"></div>
+                                </div>
+                                <p>集中式储能<br />电力系统中的大规模储能设施</p>
+                                <div class="learnMore">
+                                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                        style="height: 20px;">
+                                    <span>进一步了解</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="banner">
+                <h3 class="bannerTitle" style="font-size: 20px;">产品&服务—铁铬液流电池</h3>
+                <!-- <section class="article-list">
+                    {eyou:list pagesize="10" titlelen="38"}
+                    <article>
+                        {eyou:notempty name="$field.is_litpic"}
+                        <a href="{$field.arcurl}" title="{$field.title}" style="float: left; margin-right: 10px"> <img src="{$field.litpic}" alt="{$field.title}" height="100" /> </a>
+                        {/eyou:notempty} 
+                        <h2><a href="{$field.arcurl}" class="">{$field.title}</a><span>{$field.click}°C</span></h2>
+                        
+                    </article>
+                    {/eyou:list}
+                </section> -->
+                <!-- 内容 -->
+                <div class="socialResponsibility">
+                    <div class="socialBox">
+                        <a href="index.php?m=home&c=View&a=index&aid=117">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyPower1.jpeg" alt="">
+                            <div class="socialBoxText">
+                                <h2>K-Power</h2>
+                                <div class="progress">
+                                    <div class="progressPercent"></div>
+                                </div>
+                                <p>全系热熔外封装<br />从根本上解决泄露风险</p>
+                                <div class="learnMore">
+                                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                        style="height: 20px;">
+                                    <span>进一步了解</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="socialBox">
+                        <a href="index.php?m=home&c=View&a=index&aid=118">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyPower2.jpeg" alt="">
+                            <div class="socialBoxText">
+                                <h2>M-Power</h2>
+                                <div class="progress">
+                                    <div class="progressPercent"></div>
+                                </div>
+                                <p>集装箱一体化设计<br />标准化、模块化易于系统扩容</p>
+                                <div class="learnMore">
+                                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                        style="height: 20px;">
+                                    <span>进一步了解</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="socialBox">
+                        <a href="index.php?m=home&c=View&a=index&aid=119">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyPower3.png" alt="">
+                            <div class="socialBoxText">
+                                <h2>X-Power</h2>
+                                <div class="progress">
+                                    <div class="progressPercent"></div>
+                                </div>
+                                <p>根据需求定制<br />灵活构建不同规模的系统</p>
+                                <div class="learnMore">
+                                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                        style="height: 20px;">
+                                    <span>进一步了解</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="socialResponsibility socialResponsibility1">
+                    
+    
+                    <div class="socialBoxText energyProduct socialBoxText1">
+                        <h2 class="energyProductTitle">采用铬铁合金直接制备电解液</h2>
+                        <div class="progress">
+                            <div class="progressPercent"></div>
+                        </div>
+                        <h2 class="energyProductName">容量单元—高电密</h2>
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyProduct1.png" alt=""
+                        class="energyProductImg">
+                        <p class="height-middle energyProductDesc">
+                            打通电解液生产上下游，完善电解液制备工艺，在电解液的生产、制作过程中，跳过氧化还原反应，缩短生产流程，提升生产效率；
+                        </p>
+                        <p class="height-middle energyProductDesc" style="margin-top: 8px;">
+                            严格把控生产过程，提升工艺水平，减少六价铬离子的析出，不会产生对人体有害的工业废渣，过程清洁，环境友好。
+                        </p>
+                        <div class="energyAdvantage energyAdvantage1">
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon6.png"
+                                    class="img-thumbnail">
+                                <p class="text-center">短流程</p>
+                            </div>
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon7.png"
+                                    class="img-thumbnail">
+                                <p class="text-center height-big">更环保</p>
+                            </div>
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon8.png"
+                                    class="img-thumbnail">
+                                <p class="text-center height-big">高效率</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="socialResponsibility socialResponsibility1">
+                    
+    
+                    <div class="socialBoxText energyProduct energyProduct2">
+                        <h2 class="energyProductTitle">实现自动化生产的电堆制造</h2>
+                        <div class="progress">
+                            <div class="progressPercent"></div>
+                        </div>
+                        <h2 class="energyProductName">功率单元—高效率</h2>
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyProduct2.jpeg" alt=""
+                        class="energyProductImg">
+                        <p class="height-middle energyProductDesc">
+                            经过不懈努力，已建成全球首条液流电池自动化生产线，具备电堆的全自动化生产能力，实现了液流电池的“中国速度”，切实助益中国新能源液流储能上下游产业链的成长；
+                        </p>
+                        <p class="height-middle energyProductDesc" style="margin-top: 8px;">
+                            不断提升电堆功率效率，长期致力于高性能电池材料技术（电解液、双极板、离子膜等）、高功率密度电堆技术的研发。
+                        </p>
+                        <div class="energyAdvantage">
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon6.png"
+                                    class="img-thumbnail">
+                                <p class="text-center">高电密</p>
+                            </div>
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon7.png"
+                                    class="img-thumbnail">
+                                <p class="text-center height-big">自动化</p>
+                            </div>
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon8.png"
+                                    class="img-thumbnail">
+                                <p class="text-center height-big">无泄漏</p>
+                            </div>
+                        </div>
+                        <!-- <div class="learnMore">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                style="height: 20px;">
+                            <span>进一步了解</span>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="socialResponsibility socialResponsibility1">
+                    
+    
+                    <div class="socialBoxText energyProduct">
+                        <h2 class="energyProductTitle">专属液流电池的FBMS</h2>
+                        <div class="progress">
+                            <div class="progressPercent"></div>
+                        </div>
+                        <h2 class="energyProductName">控制单元—高智能</h2>
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyProduct4.jpg" alt=""
+                        class="energyProductImg">
+                        <p class="height-middle energyProductDesc">
+                            针对液流电池特性和充放电电压变化，智能地根据荷电状态灵活对电池功率进行调整，实现电池效率最大化；
+                        </p>
+                        <p class="height-middle energyProductDesc" style="margin-top: 8px;">
+                            突破液流电池在热管理、管路等辅助系统的复杂设计，实现了高可靠性、高集成度、高产品化的液流电池设计。
+                        </p>
+                        <div class="energyAdvantage">
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon6.png"
+                                    class="img-thumbnail">
+                                <p class="text-center">智能化</p>
+                            </div>
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon7.png"
+                                    class="img-thumbnail">
+                                <p class="text-center height-big">精准化</p>
+                            </div>
+                            <div>
+                                <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyIcon8.png"
+                                    class="img-thumbnail">
+                                <p class="text-center height-big">简易化</p>
+                            </div>
+                        </div>
+                        <!-- <div class="learnMore">
+                            <img src="{eyou:global name='web_templets_pc' /}/skin/images/next.png" alt=""
+                                style="height: 20px;">
+                            <span>进一步了解</span>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+            <div class="banner">
+                <h3 class="bannerTitle">创新能力</h3>
+                <div class="energyInnovate">
+                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/energyInnovate.jpeg" class="img-thumbnail x4">
+                    <div class="x8 energyInnovateNum">
+                        
+                        
+                        <div class="x12">
+                            <div class="x6">
+                                <h4>研发技术人员超</h4>
+                                <p>100<span>人</span></p>
+                            </div>
+                            <div class="x6">
+                                <h4>研发技术人员占比</h4>
+                                <p>31<span>%</span></p>
+                            </div>
+                            
+                        </div>
+                        <div class="blank"></div>
+                        <div class="x12">
+                            <div class="x6">
+                                <h4>研发投入(23年)</h4>
+                                <p>10000<span>万元</span></p>
+                            </div>
+                            <div class="x6">
+                                <h4>国内外专利申请超</h4>
+                                <p>100<span>个</span></p>
+                            </div>
+                        </div>
+                        <div class="blank"></div>
+                        <div class="x12">
+                            <div class="x6">
+                                <h4>国内外技术中心</h4>
+                                <p>3<span>个</span></p>
+                            </div>
+                            <div class="x6">
+                                <h4>研究生工作站</h4>
+                                <p>1<span>个</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        {eyou:include file="footer.htm" /}
+    </body>
+    <script>
+        
+        $(window).scroll(function(event){
+            var toTop = $(window).scrollTop();
+            if(toTop>100){
+            $('#pc-header').hide()
+            }else{
+            $('#pc-header').show()
+            }
+        });
+    </script>
+</html>
+{eyou:static file="skin/js/jquery.min.js" /}
+{eyou:static file="skin/js/pintuer.js" /}
+{eyou:static file="skin/js/common.js" /}
+{eyou:static file="skin/js/mobile.js" /}
+<!-- Owl Carousel -->
+{eyou:static file="skin/Lib/OwlCarousel2.21/owl.carousel.min.css" /}
+{eyou:static file="skin/Lib/OwlCarousel2.21/owl.carousel.min.js" /}
+{eyou:static file="skin/Lib/OwlCarousel2.21/custom.js" /}

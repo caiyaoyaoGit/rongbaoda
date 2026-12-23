@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head> 
+    <title>{$eyou.field.seo_title}</title> 
+    <meta name="renderer" content="webkit" /> 
+    <meta charset="utf-8" /> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=0,minimal-ui" /> 
+    <meta name="description" content="{$eyou.field.seo_description}" /> 
+    <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+    <link href="{eyou:global name='web_cmspath' /}/favicon.ico" rel="shortcut icon" type="image/x-icon" /> 
+    <link rel="stylesheet" type="text/css" href="https://www.eyoucms.com/skin/css/model-style.css" />
+    {eyou:static file="skin/style/pintuer.css" /}
+    {eyou:static file="skin/style/header.css" /}
+    {eyou:static file="skin/style/style.css" /}
+    {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+</head>
+<body>
+{eyou:include file="header.htm" /}
+<!-- 第一 -->
+<div class="layout bg-gray" id="boxBanner">
+    <div class="modelBox">
+        <h2 id="titleContent">关于 融保达</h2>
+        <h2 id="headline">融保达是一家综合性新能源企业，以新能源产业为基础，依托新能源产业链开拓发展，多种经营齐头并进，业务涉及风电、光伏和储能项目建设投资和经营，新型储能的生产制造、风电后服、大件运输、文旅产业等。</h2>
+        <div class="iconBox">
+            <div class="iconBanner">
+                <div class="icon_div"><img src="{eyou:global name='web_templets_pc'/}/skin/images/icon1.png" alt=""></div>
+                <p class="centerTitle">2010</p>
+                <p class="bottomTitle">年成立</p>
+            </div>
+            <div class="iconBanner">
+                <div class="icon_div"><img src="{eyou:global name='web_templets_pc'/}/skin/images/icon4.png" alt=""></div>
+                <p class="centerTitle">2</p>
+                <p class="bottomTitle">亿注册资本</p>
+            </div>
+            <div class="iconBanner">
+                <div class="icon_div"><img src="{eyou:global name='web_templets_pc'/}/skin/images/icon5.png" alt=""></div>
+                <p class="centerTitle">58.6</p>
+                <p class="bottomTitle">亿资产规模</p>
+            </div>
+            <div class="iconBanner">
+                <div class="icon_div"><img src="{eyou:global name='web_templets_pc'/}/skin/images/icon2.png" alt=""></div>
+                <p class="centerTitle">5</p>
+                <p class="bottomTitle">个省布局项目</p>
+            </div>
+            <div class="iconBanner">
+                <div class="icon_div"><img src="{eyou:global name='web_templets_pc'/}/skin/images/icon3.png" alt=""></div>
+                <p class="centerTitle">100+</p>
+                <p class="bottomTitle">名员工</p>
+            </div>
+        </div>
+    </div>
+    <div class="line">
+        <div class="x12">
+            <div class="slides owl-carousel dot-center slides-arrow">
+            {eyou:adv pid='7'}
+                <div class="item">
+                    <img class="bannerSwper" src="{$field.litpic}" class="img-responsive">
+                </div>
+            {/eyou:adv}
+            </div>
+        </div>
+    </div>
+</div>
+<!-- 第二 -->
+<div class="layout bg-gray" id="boxBanner">
+    <div class="modelBox2">
+        <h2 class="titleContent1">我们的愿景</h2>
+        <h2 class="headline1">促进绿色能源转型，共筑美好家园</h2>
+        <h2 class="titleContent1">我们的使命</h2>
+        <h2 class="headline1">真诚、宽容、求是</h2>
+        <h2 class="titleContent1">我们的价值观</h2>
+        <h2 class="headline1">做人类碳中和进程中的一块砖</h2>
+    </div>
+    <div class="line">
+        <div class="x12">
+            <div class="slides owl-carousel dot-center slides-arrow">
+            {eyou:adv pid='8'}
+                <div class="item">
+                    <img class="bannerSwper1" src="{$field.litpic}" class="img-responsive">
+                </div>
+            {/eyou:adv}
+            </div>
+        </div>
+    </div>
+</div>
+<!-- 第三 -->
+<div class="copyBox">
+    <h1>公司分布</h1>
+    <div class="distribution">
+        <p><span class="urlTitle">北京</span><span class="contentTitle">融保达总部/研发中心/绿色未来展示中心</span></p>
+        <p><span class="urlTitle">扬州</span><span class="contentTitle">储能生产基地/零碳园区</span></p>
+        <p><span class="urlTitle">三门峡</span><span class="contentTitle">材料生产基地/材料研发中心</span></p>
+        <p><span class="urlTitle">新疆</span><span class="contentTitle">生产基地/零碳园区</span></p>
+        <p><span class="urlTitle">南京</span><span class="contentTitle">运营中心</span></p>
+        <p><span class="urlTitle">上海</span><span class="contentTitle">研发中心</span></p>
+    </div>
+</div>
+<!-- 地图 -->
+<div class="chartMapContent">
+    <div id="chart_map"></div>
+</div>
+<!--网站公用底部——开始-->
+{eyou:include file="footer.htm" /}
+<!--网站公用底部——结束-->
+</body>
+<style>
+#pc-header{
+	position: fixed;
+	z-index: 100;
+	width: 100%;
+}
+#boxBanner{position: relative;}
+.bannerSwper{width: 100%;object-fit:cover;}
+.bannerSwper1{width: 100%;height: 700px;}
+#titleContent{color: #fff;font-weight: 700;font-size:30px;padding-bottom: 10px;}
+#headline{color: #fff;font-size: 16px;width:100%;line-height: 30px;font-weight: bold;margin-top: 20px;}
+.modelBox{position: absolute;width:66%;height: 500px;top:30%;left: 0px;right: 0;z-index: 99;margin: auto;}
+.iconBox{width: 100%;display: flex;justify-content: space-between;margin-top: 70px;}
+.iconBanner{width: 16%;}
+.icon_div{width: 100%;}
+.icon_div img{width: 30%;height: auto;}
+.centerTitle{font-size: 32px;font-weight: bold;color: #fff;margin:20px 0 10px;}
+.bottomTitle{font-size: 16px;color: #fff;}
+
+.modelBox2{position: absolute;width:66%;top:20%;left: 0;right: 0;margin: auto;z-index: 99;}
+.modelBox2 h2{text-align: center;}
+.titleContent1{font-size: 26px;font-weight: 700;color: #fff;margin-top: 60px;}
+.headline1{font-size: 16px;color: #fff;margin-top:25px;}
+.copyBox{width:70%;margin: 30px auto;}
+.copyBox h1{font-size: 26px;color: #000;font-weight: 700;text-align: center;}
+.distribution{width: 100%;display: flex;justify-content: space-between;flex-wrap: wrap;margin-top: 40px;}
+.distribution p{width: 50%;display: flex;margin-bottom: 30px;padding-left: 50px;}
+.distribution p .urlTitle{font-size: 18px;font-weight: 700;border-right: 2px solid rgb(0,194,84);padding-right: 20px;margin-right: 20px;width: 100px;text-align: right;}
+.distribution p .contentTitle{font-size: 14px;}
+
+.chartMapContent{width: 100%;height: 600px;margin-top: 0px;margin-bottom: 70px;}
+#chart_map{width: 100%;height: 600px;background: #fff!important;}
+
+.amap-marker-label{border:none;border-bottom: 2px solid rgb(255, 255, 255,0.6);background: none;width: 70px;font-size: 14px;color: #000;}
+.amap-logo,.amap-copyright,.amap-scale-middle,.amap-scale-text,.amap-scale-edgeright,.amap-scale-edgeleft{
+    display: none !important; /* 将 Logo 设置为不显示 */
+}
+</style>
+</html>
+<script>
+var windowHeight = $(window).height()+'px';
+$('.bannerSwper').css({'height':windowHeight})
+</script>
+<script type="text/javascript" src="https://webapi.amap.com/maps?v=1.4.15&key=cc9393426c4cdd55cbfd1e15280c2e12&plugin=Map3D,AMap.DistrictLayer,AMap.Scale,AMap.ToolBar"></script>
+<script type="text/javascript" src="https://a.amap.com/jsapi_demos/static/demo-center/data/china-pp.js"></script>
+<script>
+var SOC = 'CHN'
+var colors = {};
+var GDPSpeed = {
+    '520000':10,//贵州
+    '540000':10,//西藏
+    '530000':8.5,//云南 
+    '500000':8.5,//重庆
+    '360000':8.5,//江西
+    '340000':8.0,//安徽
+    '510000':7.5,//四川
+    '350000':8.5,//福建
+    '430000':8.0,//湖南
+    '420000':7.5, //湖北
+    '410000':7.5,//河南
+    '330000':7.0,//浙江
+    '640000':7.5,//宁夏
+    '650000':7.0,//新疆
+    '440000':7.0,//广东
+    '370000':7.0,//山东
+    '450000':7.3,//广西
+    '630000':7.0,//青海
+    '320000':7.0,//江苏
+    '140000':6.5,//山西
+    '460000':7,// 海南
+    '310000':6.5,//上海
+    '110000':6.5, // 北京
+    '130000':6.5, // 河北
+    '230000':6, // 黑龙江
+    '220000':6,// 吉林
+    '210000':6.5, //辽宁
+    '150000':6.5,//内蒙古
+    '120000':5,// 天津
+    '620000':6,// 甘肃
+    '610000':8.5,// 甘肃
+    '710000':2.64, //台湾
+    '810000':3.0, //香港
+    '820000':4.7 //澳门
+
+}
+var getColorByDGP = function(adcode){
+    if(!colors[adcode]){
+        var gdp = GDPSpeed[adcode];
+        if(!gdp){
+            colors[adcode] = 'rgba(227,227,227)'
+        }else{   
+            var r = 51;
+            var g = 51;
+            var b = 51;
+            var a = gdp/10;
+            colors[adcode] = 'rgba('+ r +','+ g +','+b+',0.3)';
+        }
+    }
+    return colors[adcode]
+}
+var disCountry = new AMap.DistrictLayer.Country({
+    zIndex:10,
+    SOC:'CHN',
+    depth:1,
+    styles:{
+        // 'nation-stroke':'#000',
+        'coastline-stroke':'#0088ff',
+        // 'province-stroke':'#888888',
+        'fill':function(props){
+           return getColorByDGP(props.adcode_pro)
+        }
+    }
+})
+var map = new AMap.Map("chart_map",{
+        zooms: [4, 8],
+        zoomEnable: false, // 禁止地图放大缩小
+        center:[106.122082,37.719192],
+        zoom: 1,
+        isHotspot:false,
+        dragEnable: false,
+        keyboardEnable:false,
+        defaultCursor:'pointer',
+        rotateEnable: true,
+        layers:[
+            disCountry
+        ],
+        viewMode:'3D',
+        resizeEnable: true
+})
+// 禁止地图鼠标移动
+
+map.addControl(new AMap.Scale());
+map.addControl(new AMap.ToolBar({liteStyle:true}));
+var markers = [{
+    position: [116.52, 39.78], 
+    labelContent: '北京' 
+}, {
+    position: [119.51, 33.57],
+    labelContent: '扬州'
+},{
+    position: [121.44, 30.83],
+    labelContent: '上海'
+},{
+    position: [89.10, 44.78],
+    labelContent: '新疆'
+},{
+    position: [111.05, 34.69],
+    labelContent: '三门峡'
+},{
+    position: [118.77,32.12],
+    labelContent: '南京'
+}];
+var marker,positionPx;
+for(let i in markers){
+    marker = new AMap.Marker({
+    position:markers[i].position,
+    // icon: 'https://www.xirongchuneng.com/uploads/allimg/upload/20240117160535.png',
+    offset: new AMap.Pixel(-13, -30)
+    });
+    // if(markers[i].labelContent=='扬州'){
+    //     positionPx = 'right'
+    // }else{
+    //     positionPx = 'left'
+    // }
+    marker.setMap(map);
+        marker.setLabel({
+        offset: new AMap.Pixel(10, 10),  //设置文本标注偏移量
+        content: markers[i].labelContent, //设置文本标注内容
+        direction: 'left', //设置文本标注方位
+    });
+}
+$(window).scroll(function(event){
+    var toTop = $(window).scrollTop();
+    if(toTop>100){
+    $('#pc-header').hide()
+    }else{
+    $('#pc-header').show()
+    }
+});
+</script>

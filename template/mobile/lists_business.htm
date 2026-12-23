@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>{$eyou.field.seo_title}</title>
+    <meta name="renderer" content="webkit" />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=0,minimal-ui" />
+    <meta name="description" content="{$eyou.field.seo_description}" />
+    <meta name="keywords" content="{$eyou.field.seo_keywords}" />
+    <link href="{eyou:global name='web_cmspath' /}/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- <link rel="stylesheet" type="text/css" href="https://www.eyoucms.com/skin/css/model-style.css" /> -->
+    {eyou:static file="skin/style/pintuer.css" /}
+    {eyou:static file="skin/style/header.css" /}
+    {eyou:static file="skin/style/style.css" /}
+    {eyou:static file="skin/Lib/font-awesome/css/font-awesome.min.css" /}
+    <style>
+        #m-header {
+            z-index: 101 !important;
+        }
+
+        .container1 {
+            padding: 0 20px;
+        }
+
+        .boxBanner {
+            position: relative;
+        }
+
+        #pc-header {
+            position: fixed;
+            z-index: 100;
+            width: 100%;
+        }
+
+        .bannerSwper {
+            width: 100%;
+            /* height: 700px; */
+            object-fit: cover;
+        }
+
+        .businessNav {
+            width: 100%;
+            position: fixed;
+            z-index: 999;
+            bottom: 0;
+            color: #fff;
+            font-weight: 700;
+            font-size: 18px;
+            translate: none;
+            rotate: none;
+            scale: none;
+            display: flex;
+            background-color: rgba(0, 0, 0, .3);
+        }
+
+        .businessNav img {
+            height: 30px;
+        }
+
+        .businessNav .businessIcon {
+            text-align: center;
+
+            flex: 1;
+            /* padding: 40px 0; */
+            border-top: 1px solid rgba(255, 255, 255, .2);
+            border-right: 1px solid rgba(255, 255, 255, .1);
+            cursor: pointer;
+        }
+
+        .businessNav .businessIcon a {
+            color: #fff;
+            display: block;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .businessNav .businessIcon a:hover {
+            background-color: rgba(0, 0, 0, .5);
+        }
+
+        .businessNav .businessIcon img {
+            height: 30px;
+            margin-bottom: 8px;
+            /* vertical-align: middle; */
+        }
+
+        .businessNav .businessIcon a span {
+            /* vertical-align: middle; */
+            display: block;
+        }
+        .container-layout{padding-top: 16px;}
+    </style>
+</head>
+
+<body>
+    {eyou:include file="header.htm" /}
+    <div class="layout bg-white travel boxBanner">
+
+        <div class="line">
+            <div class="x12">
+                    <div class="item">
+                        <img src="{eyou:global name='web_templets_pc' /}/skin/images/business1.jpeg"
+                            class="img-responsive bannerSwper">
+                    </div>
+               
+            </div>
+        </div>
+        <div class="businessNav">
+            <div class="businessIcon">
+                <a href="index.php?m=home&c=Lists&a=index&tid=70">
+                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/ico3.png" alt="">
+                    <span>新能源开发</span>
+                </a>
+            </div>
+            <div class="businessIcon">
+                <a href="index.php?m=home&c=Lists&a=index&tid=71">
+                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/ico2.png" alt="">
+                    <span>新型储能</span>
+                </a>
+            </div>
+            <div class="businessIcon">
+                <a href="index.php?m=home&c=Lists&a=index&tid=72">
+                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/ico6.png" alt="">
+                    <span>大件运输</span>
+                </a>
+            </div>
+            <div class="businessIcon">
+                <a href="index.php?m=home&c=Lists&a=index&tid=73">
+                    <img src="{eyou:global name='web_templets_pc' /}/skin/images/ico5.png" alt="">
+                    <span>文化旅游</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script>
+    var windowHeight = $(window).height() + 'px';
+    $('.bannerSwper').css({ 'height': windowHeight })
+</script>
+
+</html>
+{eyou:static file="skin/js/jquery.min.js" /}
+{eyou:static file="skin/js/pintuer.js" /}
+{eyou:static file="skin/js/common.js" /}
+{eyou:static file="skin/js/mobile.js" /}
+<!-- Owl Carousel -->
+{eyou:static file="skin/Lib/OwlCarousel2.21/owl.carousel.min.css" /}
+{eyou:static file="skin/Lib/OwlCarousel2.21/owl.carousel.min.js" /}
+{eyou:static file="skin/Lib/OwlCarousel2.21/custom.js" /}
